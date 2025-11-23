@@ -1,0 +1,45 @@
+{
+  "name": "glitch-hello-node",
+  "version": "0.1.0",
+  "description": "A simple Node app built on express, instantly up and running. Built to be remixed on Glitch.com.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "bot": "node telegram_bot.js"
+  },
+  "author": "glitch-hello-node",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/repository"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "base64-js": "^1.5.1",
+    "body-parser": "^1.20.2",
+    "cheerio": "1.0.0-rc.9",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.0.0",
+    "express": "^4.17.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "form-data": "^4.0.0",
+    "fs": "^0.0.1-security",
+    "jsonwebtoken": "^9.0.0",
+    "luxon": "^3.3.0",
+    "moment": "^2.29.4",
+    "multer": "^1.4.2",
+    "node-fetch": "^2.6.1",
+    "node-persist": "^3.1.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "random": "^3.0.6",
+    "sharp": "^0.32.0",
+    "telebot": "^1.2.0",
+    "telegraf": "^4.7.0",
+    "uuid": "^9.0.0",
+    "vm2": "^3.9.17"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
